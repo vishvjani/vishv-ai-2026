@@ -1,0 +1,62 @@
+# VISHV AGENT 2026 — Requirements
+# Install: pip install -r requirements.txt
+
+# ── Core AI ──────────────────────────────────────────────────────
+openai>=1.30.0
+groq>=0.15.0
+anthropic>=0.25.0
+
+# ── Memory ───────────────────────────────────────────────────────
+chromadb>=0.5.0
+
+# ── Data & Visualization ─────────────────────────────────────────
+pandas>=2.2.0
+numpy>=1.26.0
+matplotlib>=3.8.0
+plotly>=5.20.0
+openpyxl>=3.1.0
+pdfplumber>=0.11.0
+
+# ── Automation ───────────────────────────────────────────────────
+playwright>=1.43.0
+pyautogui>=0.9.54
+pyperclip>=1.8.2
+
+# ── UI & Output ──────────────────────────────────────────────────
+rich>=13.7.0
+pydantic>=2.6.0
+
+# ── System ───────────────────────────────────────────────────────
+psutil>=5.9.0
+plyer>=2.1.0
+pyttsx3>=2.90
+
+# ── Web ──────────────────────────────────────────────────────────
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+aiohttp>=3.9.0
+
+# ── Deep Research Engine (2026) ───────────────────────────────────
+tavily-python>=0.3.0          # Primary search API
+ddgs>=6.0.0                    # Free fallback search (renamed from duckduckgo-search)
+exa-py>=1.0.0                  # Exa AI neural search — semantic accuracy + Groq rate-limit fallback
+trafilatura>=1.8.0            # Web content extraction
+sentence-transformers>=2.7.0  # Local embeddings for RAG + MMR reranking (all-MiniLM-L6-v2)
+
+# ── Diagrams ─────────────────────────────────────────────────────
+graphviz>=0.20.0
+
+# ── Utilities ────────────────────────────────────────────────────
+python-dotenv>=1.0.0
+Pillow>=10.0.0
+
+# ── 2026-Era Agent Upgrades ──────────────────────────────────────
+schedule>=1.2.0           # Background task scheduler (ProactiveIntelligence)
+loguru>=0.7.0             # Structured logging (better than print for production)
+websockets>=12.0          # Live data streams (future real-time features)
+langchain-core>=0.2.0     # Tool abstractions (optional, for future LangGraph)
+
+# ── API Server (Feature 1 + 4) ────────────────────────────────────
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+sse-starlette>=1.8.0      # Server-Sent Events for streaming responses

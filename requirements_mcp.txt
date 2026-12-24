@@ -1,0 +1,14 @@
+﻿# VISHV MCP Integration — Additional Requirements
+# Install: pip install -r requirements_mcp.txt
+#
+# These are NEW packages on top of existing requirements.txt
+# Run BOTH: pip install -r requirements.txt -r requirements_mcp.txt
+
+# ── MCP Core ─────────────────────────────────────────────────────
+mcp>=1.0.0                    # Model Context Protocol client library
+
+# ── Already in requirements.txt (listed for clarity) ─────────────
+# aiohttp>=3.9.0              # HTTP client for SSE transport
+# pydantic>=2.0               # Config validation
+# rich>=13.7.0                # Console UI
+# python-dotenv>=1.0.0        # .env loading

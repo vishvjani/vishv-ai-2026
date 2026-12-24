@@ -1,0 +1,26 @@
+# VISHV Security Dependencies
+# Install: pip install -r requirements_security.txt
+
+# Code Execution Sandboxing
+RestrictedPython>=7.0
+
+# Rate Limiting
+slowapi>=0.1.9
+
+# Input Validation & Sanitization
+bleach>=6.1.0
+validators>=0.22.0
+
+# Authentication & JWT
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+
+# Security Headers
+secure>=0.3.0
+
+# Secrets Management (optional, for production)
+python-decouple>=3.8
+
+# SQL Injection Prevention (already using SQLite3 parameterized queries)
+# But adding SQLAlchemy for better ORM support
+sqlalchemy>=2.0.0
